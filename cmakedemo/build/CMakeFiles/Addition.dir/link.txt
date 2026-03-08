@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/Addition.dir/main.cpp.o -o Addition  -Wl,-rpath,"/mnt/c/Users/Sajeed/Dropbox/PC/Desktop/Sajeed Code/cmakedemo/build/mylib" mylib/libcalc.so 

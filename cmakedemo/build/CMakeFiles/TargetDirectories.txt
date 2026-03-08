@@ -1,0 +1,6 @@
+/mnt/c/Users/Sajeed/Dropbox/PC/Desktop/Sajeed Code/cmakedemo/build/CMakeFiles/Addition.dir
+/mnt/c/Users/Sajeed/Dropbox/PC/Desktop/Sajeed Code/cmakedemo/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/Sajeed/Dropbox/PC/Desktop/Sajeed Code/cmakedemo/build/CMakeFiles/rebuild_cache.dir
+/mnt/c/Users/Sajeed/Dropbox/PC/Desktop/Sajeed Code/cmakedemo/build/mylib/CMakeFiles/calc.dir
+/mnt/c/Users/Sajeed/Dropbox/PC/Desktop/Sajeed Code/cmakedemo/build/mylib/CMakeFiles/edit_cache.dir
+/mnt/c/Users/Sajeed/Dropbox/PC/Desktop/Sajeed Code/cmakedemo/build/mylib/CMakeFiles/rebuild_cache.dir
